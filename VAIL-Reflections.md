@@ -4,3 +4,8 @@ Reflections listed below.
 **2/8/2021 - Day 1**
 
 I have minimal experience with Python, so I spent day 1 trying to gain a basic understanding. I installed Python and created a basic program to see how the syntax differs from C++ and Java. I also created a google colab file to see how that works as well. I have always wanted to learn Python and AI/ML and believe this program will give me the push I have been looking for. I am super excited to learn so much over the next 6 weeks! However, I am a bit nervous about workload. School has been a lot recently, so it will be a challenge balancing everything.
+
+***
+**2/9/2021 - Day 2**
+
+Supervised learning utilizes data which has both an input and a desired output. When each training cycle is executed, the output is used in a cost function to determine how far off the model is from the desired output. When looking at an example cost function graph, it may appear to have hills and valleys. To obtain an optimal function, we must go down the hill as much as possible in a process known as gradient descent. Using partial derivates, we can calculate how a slight change in one of the weights of our function will affect the cost. Using these values, we can calculate the slope which tells us the direction in which we want to move. We can then make slight edits to our weights and repeat the process over and over again until we reach the valley-floor. Unsupervised learning is used to find relationships within data. The data provided does not have a desired output, so it instead looks for patterns within the data.

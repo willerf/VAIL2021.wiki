@@ -19,3 +19,9 @@ To understand what a Tensor is, it is important to understand scalars and vector
 
 There were a few things I noticed about the computations in the tutorials. For starters, I was surprised by how little code it took to train the model in comparison to the data manipulation and set up prior. I have worked on neural network projects in the past, but they were all coded without the use of libraries in C++ and Java. When I worked in those languages, I had to manually code in mathematical formulas and algorithms to handle backpropagation and other calculations. However, with TensorFlow, everything is being done behind the scenes. So, sections which took me hours to code were minimized to a single line in these projects.
 
+***
+**2/11/2021 - Day 4**
+
+Malaria is one of the leading causes of death around the world, primarily in Africa. The disease has had a profound effect on young children and pregnant women. Using machine learning, I hope to automate just one segment of the diagnostic process through identifying whether or not a cell has been parasitized. I have worked with this dataset in the past in other languages, and my biggest challenge has been actually prepping the data. All of the images come in different resolutions and different aspect ratios. Scikit-image will greatly simplify this process into a few lines of code. I believe that a convolutional neural network would be the best fit for this dataset. A CNN can pick up certain details from images, so it would be able to see the spots which identify them as parasitized cells.
+
+https://www.kaggle.com/iarunava/cell-images-for-detecting-malaria

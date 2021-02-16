@@ -29,3 +29,8 @@ https://www.kaggle.com/iarunava/cell-images-for-detecting-malaria
 I do not think that it is ethical to track the common person in hopes of uncovering terrorists. To do so would mean giving up our everyday movements to the US government, which could be dangerous if used improperly. In other countries, we have seen the power of what extreme surveillance of citizens can do. Allowing our phones to be tracked would be one step in the direction of a dangerous future.
 
 I also do not believe that it is ethical to steal someone else's intellectual property. No one has the right to someone else's invention. If an algorithm were invented that could help millions of people, I would hope that the inventor would not sit on something so important.
+
+***
+**2/12/2021 - Day 5**
+
+Over the weekend, I caught up with all the material and completed the code for day 5. I was able to achieve an 85.5% accuracy rating with the kaggle sarcasm data set. One thing I noticed was that during the first few epochs the accuracy would often increase before slowly decreasing from its peak. Often the accuracy rating would rise as high as 86.5% before decreasing down to around 82%-83%. Why does this happen? Is there anyway to stop training midway through to capture the highest accuracy percentage?

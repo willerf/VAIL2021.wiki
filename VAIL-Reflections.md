@@ -34,3 +34,9 @@ I also do not believe that it is ethical to steal someone else's intellectual pr
 **2/12/2021 - Day 5**
 
 Over the weekend, I caught up with all the material and completed the code for day 5. I was able to achieve an 85.5% accuracy rating with the kaggle sarcasm data set. One thing I noticed was that during the first few epochs the accuracy would often increase before slowly decreasing from its peak. Often the accuracy rating would rise as high as 86.5% before decreasing down to around 82%-83%. Why does this happen? Is there anyway to stop training midway through to capture the highest accuracy percentage?
+
+***
+**2/15/2021 - Day 8**
+
+Code: https://github.com/willerf/VAIL2021/blob/main/handwritten_digits_full_dataset.ipynb
+

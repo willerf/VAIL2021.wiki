@@ -40,3 +40,8 @@ Over the weekend, I caught up with all the material and completed the code for d
 
 Code: https://github.com/willerf/VAIL2021/blob/main/handwritten_digits_full_dataset.ipynb
 
+***
+**2/16/2021 - Day 9**
+
+When I started playing the game, I was asked to hire the most qualified employees. At first, it started slow to allow me to get the hang of things. It also showed me highly qualified yellow people and less qualified blue people. Therefore, I may have developed an implicit bias in favor of yellow people. In the follow rounds, it quickly sped up leaving little time to actually look at the qualifications of each individual. As a result, there was a higher likelihood that I would hire a yellow person as I implicitly associated yellow with qualified. The data from my hiring selections was then combined with a model from Apple and used to train a machine to do my job for me. However, it replicated my implicit biases within the data I created resulting in far more yellow people being hired even if they were less qualified than a blue individual. I thought that this game very effectively introduced machine learning in a theoretical sense.
+

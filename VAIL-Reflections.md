@@ -56,3 +56,8 @@ In a fully connected Neural Network, every single layer is fully connected to th
 **2/18/2021 - Day 11**
 
 Code: https://github.com/willerf/VAIL2021/blob/main/MNIST_CNN.ipynb
+
+***
+**2/19/2021 - Day 12**
+
+https://github.com/willerf/VAIL2021/blob/main/cats_vs_dogs.ipynb

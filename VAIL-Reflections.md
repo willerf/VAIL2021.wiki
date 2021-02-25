@@ -60,4 +60,9 @@ Code: https://github.com/willerf/VAIL2021/blob/main/MNIST_CNN.ipynb
 ***
 **2/19/2021 - Day 12**
 
-https://github.com/willerf/VAIL2021/blob/main/cats_vs_dogs.ipynb
+Code: https://github.com/willerf/VAIL2021/blob/main/cats_vs_dogs.ipynb
+
+***
+**2/22/2021 - Day 15**
+
+Code: https://github.com/willerf/VAIL2021/blob/main/gender_classification.ipynb

@@ -57,12 +57,16 @@ In a fully connected Neural Network, every single layer is fully connected to th
 ***
 **2/18/2021 - Day 11**
 
-
+During day 11, I learned how a different model can be more accurate to classifying hand written digits. The previous model achieved 98%, while the new model reached 99%. By slightly modifying either the number of neurons in certain layers or the number of convolution/pooling layers can improve the accuracy.
 
 Code: https://github.com/willerf/VAIL2021/blob/main/MNIST_CNN.ipynb
 
 ***
 **2/19/2021 - Day 12**
+
+On day 12, I learned how to use a CNN to classify dogs and cats. I was surprised by how much the val_accuracy jumped around during each epoch. The validation accuracy went as follows: 
+70% -> 81% -> 59% -> 90% -> 85%
+I was also surprised by how long each epoch took. In previous models, it took around 6-12 seconds per epoch. However, due to the increased resolution of the animal pictures, it took over 2 minutes per epoch. Therefore, I had to reduce the tutorial number of 50 epochs down to 5.
 
 Code: https://github.com/willerf/VAIL2021/blob/main/cats_vs_dogs.ipynb
 

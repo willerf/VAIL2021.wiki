@@ -38,6 +38,8 @@ Over the weekend, I caught up with all the material and completed the code for d
 ***
 **2/15/2021 - Day 8**
 
+The dataset used during day 8 was the exact same dataset I used in my personal ai/ml projects in Java/C++. I was blown away by how much more simple the code was and how much more accurate the model was. In programming everything myself, I was able to achieve a peak accuracy of 94% with multiple hours of training. With Tensorflow/Keras, I was able to achieve an accuracy rating of 98% in minutes.
+
 Code: https://github.com/willerf/VAIL2021/blob/main/handwritten_digits_full_dataset.ipynb
 
 ***
@@ -54,6 +56,8 @@ In a fully connected Neural Network, every single layer is fully connected to th
 
 ***
 **2/18/2021 - Day 11**
+
+
 
 Code: https://github.com/willerf/VAIL2021/blob/main/MNIST_CNN.ipynb
 

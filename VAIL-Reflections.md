@@ -81,3 +81,10 @@ Code: https://github.com/willerf/VAIL2021/blob/main/gender_classification.ipynb
 **2/23/2021 - Day 16**
 
 The main advantage of the Rectified Linear activation function is that it solves the vanishing gradient problem seen with other popular activation functions like sigmoid and tanh. Those other functions which look like an S make models very sensitive around their midpoint (Around 0.5 for sigmoid and 0.0 for tanh) and very insensitive the farther away from the midpoint you go. The ReLU fixes this issue as it as a linear function for positive values. All negative values are transformed to 0 while all positive values are left as is. One use case of the ReLU activation function is in CNNs/image classification networks.
+
+***
+**2/24/2021 - Day 17**
+
+In today's action item, we developed a model to predict whether a house was above or below the median price. While many aspects of the tutorial were repeats of past days, I really liked how simplified and thorough it was. I also learned about how a loss function demonstrates the difference between our desired result and the actual result. When graphed, it can be useful in determining whether or not our model is overfitting.
+
+Code: https://github.com/willerf/VAIL2021/blob/main/house_prices.ipynb

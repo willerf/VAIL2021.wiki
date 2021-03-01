@@ -76,3 +76,8 @@ Code: https://github.com/willerf/VAIL2021/blob/main/cats_vs_dogs.ipynb
 On day 15, we developed a much more complicated CNN to identify a person's gender based on an image of their face. The model included 6 convolutional layers and 4 pooling layers. My question is, how do we determine the proper number of convolutional/pooling layers for increased accuracy? Is there a mathematical way to determine what's optimal, or do we have to guess and check over and over again?
 
 Code: https://github.com/willerf/VAIL2021/blob/main/gender_classification.ipynb
+
+***
+**2/23/2021 - Day 16**
+
+The main advantage of the Rectified Linear activation function is that it solves the vanishing gradient problem seen with other popular activation functions like sigmoid and tanh. Those other functions which look like an S make models very sensitive around their midpoint (Around 0.5 for sigmoid and 0.0 for tanh) and very insensitive the farther away from the midpoint you go. The ReLU fixes this issue as it as a linear function for positive values. All negative values are transformed to 0 while all positive values are left as is. One use case of the ReLU activation function is in CNNs/image classification networks.

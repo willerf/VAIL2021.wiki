@@ -97,3 +97,10 @@ Code: https://github.com/willerf/VAIL2021/blob/main/house_prices.ipynb
 One example of how an overfit model can be detrimental is in autonomous vehicles. If a vehicle were to be trained using a closed circuit, it may simply memorize what to do when it sees specific objects. For example, because the trees, background and buildings will all be fixed, every single time a car sees one of those static items, it may use it as a reference point for it's decision. This is why it's important to test vehicles extensively in the real world in as many situations as possible.
 
 Code: https://github.com/willerf/VAIL2021/blob/main/overfitting.ipynb
+
+***
+**2/26/2021 - Day 19**
+
+Code:
+https://github.com/willerf/VAIL2021/blob/main/autoencoder.ipynb
+https://github.com/willerf/VAIL2021/blob/main/convolutional_autoencoder.ipynb

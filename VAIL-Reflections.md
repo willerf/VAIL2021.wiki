@@ -101,6 +101,8 @@ Code: https://github.com/willerf/VAIL2021/blob/main/overfitting.ipynb
 ***
 **2/26/2021 - Day 19**
 
+Today, I learned how to use an autoencoder to downsample and upsample data. I find it really interesting as it can be used to effectively compress data into a more efficient format. Do most data compression techniques use machine learning such as autoencoders in their algorithms, or do they use a different method? I have always wondered how data compression algorithms work.
+
 Code:
 https://github.com/willerf/VAIL2021/blob/main/autoencoder.ipynb
 https://github.com/willerf/VAIL2021/blob/main/convolutional_autoencoder.ipynb
